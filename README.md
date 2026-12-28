@@ -18,9 +18,7 @@ See your place in line on your phone, step out without losing it, and get told w
 
 ## Skills
 
-| | |
-|---|---|
-| **Programming** | Python, Java, JavaScript, SQL, HTML, CSS, Bash |
-| **Databases** | MySQL, Oracle Database, SQLite |
-| **Testing and tools** | Postman, pytest, Git, VS Code |
-| **Systems** | Windows, Linux, VMware, Docker (basic) |
+- **Programming:** Python, Java, JavaScript, SQL, HTML, CSS, Bash
+- **Databases:** MySQL, Oracle Database, SQLite
+- **Testing and tools:** Postman, pytest, Git, VS Code
+- **Systems:** Windows, Linux, VMware, Docker (basic)
