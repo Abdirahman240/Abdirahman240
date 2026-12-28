@@ -1,17 +1,26 @@
 # Abdirahman Salad
 
-Computer Programming graduate in Ottawa. Open to IT support, application support, software testing and junior developer roles.
+**Computer Programming graduate in Ottawa, Canada.** Open to IT support, application support, software testing and junior developer roles.
 
-## Projects
+## Featured project
 
-**[Clinic Waiting Line](https://github.com/Abdirahman240/clinic-line)**: see your place in line from your phone. Python, Flask, SQLite, JavaScript
+### [Clinic Waiting Line](https://github.com/Abdirahman240/clinic-line)
 
-**[Natural Gas Records](https://github.com/Abdirahman240/natural-gas-records)**: manage, sort and export Alberta production data. Python, pytest
+See your place in line on your phone, step out without losing it, and get told when to come back.
+
+[![Clinic Waiting Line on a patient's phone](https://raw.githubusercontent.com/Abdirahman240/clinic-line/main/docs/patient-screens.png)](https://github.com/Abdirahman240/clinic-line)
+
+`Python` `Flask` `SQLite` `JavaScript` `pytest`
+
+## More work
+
+**[Natural Gas Records](https://github.com/Abdirahman240/natural-gas-records)**: manage, sort and export Alberta production data. `Python` `pytest`
 
 ## Skills
 
-**Programming:** Python, Java, JavaScript, SQL, HTML, CSS, Bash
-
-**Databases:** MySQL, Oracle Database, SQLite
-
-**Tools:** Git, Postman, pytest, VS Code, Linux, VMware, Docker (basic)
+| | |
+|---|---|
+| **Programming** | Python, Java, JavaScript, SQL, HTML, CSS, Bash |
+| **Databases** | MySQL, Oracle Database, SQLite |
+| **Testing and tools** | Postman, pytest, Git, VS Code |
+| **Systems** | Windows, Linux, VMware, Docker (basic) |
